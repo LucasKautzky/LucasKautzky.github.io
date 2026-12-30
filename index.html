@@ -10,7 +10,7 @@
   :root {
     --bg: #0a0b0d; --surface: #111315; --surface2: #181b1e;
     --border: rgba(255,255,255,0.06); --border2: rgba(255,255,255,0.12);
-    --red: #C41E3A; --gold: #CFB53B; --gold2: #e8d06a;
+    --red: #C41E3A; --gold: #CFB53B; --gold2: #e8d06a; --orange: #e09650;
     --text: #e8e6df; --muted: #6b6b63;
     --mono: 'Space Mono', monospace; --sans: 'DM Sans', sans-serif;
   }
@@ -117,6 +117,7 @@
   .badge-design { background: rgba(79,163,196,0.1); color: #5ab0d4; border: 1px solid rgba(79,163,196,0.2); }
   .badge-print { background: rgba(207,181,59,0.08); color: var(--gold2); border: 1px solid rgba(207,181,59,0.2); }
   .badge-sae { background: rgba(196,30,58,0.1); color: #e05070; border: 1px solid rgba(196,30,58,0.2); }
+  .badge-paused { background: rgba(240,140,40,0.1); color: var(--orange); border: 1px solid rgba(240,140,40,0.25); }
 
   .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
   .contact-text p { color: var(--muted); font-weight: 300; margin-bottom: 2rem; line-height: 1.75; }
@@ -308,7 +309,7 @@
         <h3>Night Vision Helmet</h3>
         <p>Building a helmet with an IR camera feed displayed on an internal screen. Custom modeled in CAD and printed in FDM — currently working through the electronics integration.</p>
       </div>
-      <span class="project-badge badge-print">In Progress</span>
+      <span class="project-badge badge-paused">Paused</span>
     </div>
 
     <div class="project-row">
