@@ -106,6 +106,7 @@
   .decision-choice { font-family: var(--mono); font-size: 12px; color: var(--text); letter-spacing: 0.04em; line-height: 1.6; }
   .decision-why { color: var(--muted); font-weight: 300; font-size: 0.95rem; line-height: 1.8; }
   .decision-tag { display: block; font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.35rem; }
+  .decisions-text p { font-size: 1.2rem; line-height: 1.9; }
   @media (max-width: 700px) { .decision { grid-template-columns: 1fr; gap: 0.75rem; } }
   .divider { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 
@@ -257,10 +258,10 @@
       <div class="photo-slot has-image" onclick="openLightbox(this)"><img src="Formula_pics/TSMP_V5_pic3.JPG" onerror="this.parentNode.classList.remove('has-image');this.remove()"><span class="placeholder-icon">⬡</span><span class="placeholder-text">V5 photo<br>coming soon</span></div>
     </div>
   </div>
-
+  
   <hr class="divider">
 
-  <div class="photo-section" style=".decisions-text p { font-size: 1.2rem; line-height: 1.9; };">
+    <div class="photo-section" style="margin-top: 0;">
     <div class="photo-section-label">Design Decisions</div>
     <div class="content-text decisions-text">
       <p>One of the biggest challenges when designing the switch plate was figuring out how much space I had to work with on the inside of the chassis. We needed to purchase a new inverter, and the HV cables interfered with the placement of the plate. For more than half of the semester I was planning on putting the switch plate toward the rear of the car, but eventually someone figured out the inverter could be moved two inches rearward, which gave enough room for the entire switch plate to move closer to the driver's right shoulder.</p>
