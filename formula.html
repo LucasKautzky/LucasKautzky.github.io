@@ -101,6 +101,12 @@
   .lightbox-close { position: fixed; top: 1.5rem; right: 2rem; font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; cursor: pointer; background: none; border: none; transition: color 0.2s; }
   .lightbox-close:hover { color: var(--gold); }
 
+  .decisions { display: flex; flex-direction: column; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: 2px; overflow: hidden; }
+  .decision { background: var(--surface); padding: 1.25rem 1.5rem; display: grid; grid-template-columns: 1fr 2fr; gap: 1.5rem; }
+  .decision-choice { font-family: var(--mono); font-size: 12px; color: var(--text); letter-spacing: 0.04em; line-height: 1.6; }
+  .decision-why { color: var(--muted); font-weight: 300; font-size: 0.95rem; line-height: 1.8; }
+  .decision-tag { display: block; font-family: var(--mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.35rem; }
+  @media (max-width: 700px) { .decision { grid-template-columns: 1fr; gap: 0.75rem; } }
   .divider { border: none; border-top: 1px solid var(--border); margin: 2.5rem 0; }
 
   footer { position: relative; z-index: 1; border-top: 1px solid var(--border2); padding: 1.75rem 3rem; display: flex; justify-content: space-between; align-items: center; }
@@ -227,9 +233,9 @@
     </div>
   </div>
 
-<hr class="divider">
+  <hr class="divider">
 
-  <div class="photo-section" style="margin-top: 2rem;">
+  <div class="photo-section" style="margin-top: 0;">
     <div class="photo-section-label">TSMP V4 — Charger Cart</div>
     <div class="content-text" style="margin-bottom: 1.25rem;">
       <p>V4 is in use on the charger cart.</p>
@@ -240,10 +246,8 @@
     </div>
   </div>
 
-
-
   <div class="photo-section" style="margin-top: 2rem;">
-   <div class="photo-section-label">TSMP V5 — Full Redesign</div>
+    <div class="photo-section-label">TSMP V5 — Full Redesign</div>
     <div class="content-text" style="margin-bottom: 1.25rem;">
       <p>V5 is a complete overhaul of the TSMP design, not another tweak to V3.</p>
     </div>
@@ -253,7 +257,19 @@
       <div class="photo-slot has-image" onclick="openLightbox(this)"><img src="Formula_pics/TSMP_V5_pic3.jpg" onerror="this.parentNode.classList.remove('has-image');this.remove()"><span class="placeholder-icon">⬡</span><span class="placeholder-text">V5 photo<br>coming soon</span></div>
     </div>
   </div>
+
+  <hr class="divider">
+
+  <div class="photo-section" style="margin-top: 0;">
+    <div class="photo-section-label">Design Decisions</div>
+    <div class="content-text">
+      <p>One of the biggest challenges when designing the switch plate was figuring out how much space I had to work with on the inside of the chassis. We needed to purchase a new inverter and the HV cables interfiered with the placement of the plate, and for more than half of the simester I was planning of putting the switch plate twards the rear of the car, but eventually someone figured out the inverter could be moved two inches rearward which gave enough room for the entire switch plate to move closer to the driver's right shoulder.</p>
+      <p>WRITE YOUR NEXT CHOICE AND WHY HERE.</p>
+      <p>WRITE YOUR NEXT CHOICE AND WHY HERE.</p>
+    </div>
+  </div>
 </div>
+
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">
   <button class="lightbox-close">✕ &nbsp;Close</button>
   <img id="lightbox-img" src="" alt="">
